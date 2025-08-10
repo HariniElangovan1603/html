@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     
+    <script>
+        let gender=prompt("enter gender")
+        let option=prompt("enter a age")
+        let hemoglobin=prompt("enter a hemoglobin level")
+
+          if ((option == 8) || (option == 9)) {
+        
+            if (gender=="female") {
+                if (option == 8) {
+
+                    if ((hemoglobin >= 12.0) && (hemoglobin < 16.0))
+                        document.write("hemoglobin level is normal for female");
+
+                } else if ((hemoglobin > 16.0)) {
+                    document.write("hemoglobin level is abnormal for female");
+                }
+                if (option == 9) {
+                    if ((hemoglobin >= 12.1) && (hemoglobin < 15.1))
+                        document.write("hemoglobin level is normal for females");
+
+                } else if ((hemoglobin > 15.1)) {
+                    document.write("hemoglobin level is abnormal for females");
+                }
+
+                else {
+                    document.write("invalid");
+                }
+
+            }
+            if (gender=="Male") {
+                if (option == 8) {
+
+                    if ((hemoglobin >= 13.0) && (hemoglobin < 16.0))
+                        document.write("hemoglobin level is normal for male");
+
+                } else if ((hemoglobin > 16.0)) {
+                    document.write("hemoglobin level is abnormal for male");
+                }
+                if (option == 9) {
+                    if ((hemoglobin >= 13.6) && (hemoglobin < 17.7))
+                        document.write("hemoglobin level is normal for males");
+
+                } else if ((hemoglobin > 17.7)) {
+                    document.write("hemoglobin level is abnormal for males");
+                }
+
+                else {
+                    document.write("invalid");
+                }
+
+            }
+            {
+
+            }
+
+        }
+
+    </script>
+    
+</body>
+</html>

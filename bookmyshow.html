@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        * {
+            padding: 0%;
+            margin: 0%;
+            font-family: sans-serif;
+        }
+
+        .div1 {
+            background-color: white;
+            color: black;
+            height: 60px;
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+
+
+
+        }
+
+        .main-left {
+            width: 50%;
+
+        }
+
+        .main-right {
+            width: 50%;
+            justify-content: end;
+            margin-right: 45px;
+        }
+
+        .div1 .left {
+            display: flex;
+            align-items: center;
+            margin-left: 10px;
+            margin-right: 50px;
+        }
+
+        .button1 {
+            justify-content: end;
+            height: 30px;
+            align-items: center;
+            display: flex;
+            width: 100%;
+            margin-left: 15px;
+            border-color: rgb(245, 242, 242);
+
+        }
+
+        .right {
+            display: flex;
+            align-items: center;
+        }
+
+        .place {
+            padding-right: 10px;
+            border: none;
+        }
+
+        .butt2 {
+
+            height: 30px;
+            background-color: rgb(233, 93, 93);
+            color: white;
+            border-radius: 5px;
+            border: none;
+            display: flex;
+            margin-left: 20px;
+            margin-right: 20px;
+            width: 12%;
+        }
+
+        .div2 {
+            display: flex;
+            justify-content: center;
+            background-color: rgb(245, 242, 242);
+            color: black;
+            height: 40px;
+            width: 100%;
+            justify-content: space-between;
+            border-bottom: 1px solid rgb(219, 218, 218);
+
+        }
+
+        .left2 {
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-left: 50px;
+
+
+        }
+
+        .right2 {
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-right: 50px;
+
+
+        }
+
+        .div3 {
+            background-color: rgb(206, 200, 200);
+            height: 310px;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 10px;
+            padding-top: 10px;
+
+
+
+        }
+
+        .div3 .img {
+            background-image: url("https://assets-in-gm.bmscdn.com/promotions/cms/creatives/1726036566435_playcardnewweb.jpg");
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            width: 100% 100%;
+            height: 300px;
+            display: flex;
+            justify-content: space-between;
+           
+        }
+
+        .img .libut {
+            background-color: rgb(36, 35, 35);
+            opacity: 0.8;
+            justify-content: space-between;
+            align-items: center;
+            width: 4%;
+            height: 40px;
+            color: white;
+            font-size: 25px;
+            border-radius: 0px 10px 10px 0px;
+
+
+          
+        }
+        .libut .libut2{
+            
+            border-radius: 10px 0px 0px 10px;
+        }
+
+        @media screen and (max-width:750px) {
+
+            .left img,
+            .right {
+                display: none;
+            }
+
+            .main-left {
+                width: 100%;
+            }
+
+            .button1 {
+                width: 90%;
+            }
+
+            .left2,
+            .right2 {
+                display: none;
+            }
+
+            .div2 {
+                background-color: white;
+
+            }
+
+            .div3 {
+                margin-left: none;
+            }
+
+
+        }
+        .movies{
+            background-color: rgb(235, 226, 226);
+            width: 100%;
+            height: 570px;
+        }
+        .main img{
+          display: grid;
+          grid-template-columns: auto auto auto auto auto   ;
+          color: black;
+        } 
+    </style>
+    <title>book my show</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="div1">
+        <article class="main-left left">
+            <img src="C:\Users\ELCOT\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Screenshot 2025-03-17 125933.png"
+                alt="img" width="21%" height="35px">
+            <input class="button1" type="search" id="search" name="search"
+                placeholder="Search for Movies,Events,Plays,Sports and Activities">
+        </article>
+        <section class=" main-right right">
+            <select class="place">
+                <option value="">Tirupur</option>
+                <option value="">Mumbai</option>
+                <option value="">Ahmedabad</option>
+                <option value="">Chennai</option>
+            </select>
+            <input class="butt2" type="button" value="Sign in">
+            <i class="fa-solid fa-bars"></i>
+        </section>
+    </div>
+    <div>
+        <article class="div2">
+            <section class="left2">
+                <p>Movies</p>
+                <p>Stream</p>
+                <p>Events</p>
+                <p>Plays</p>
+                <p>Sports</p>
+                <p>Activities</p>
+            </section>
+            <section class="right2">
+                <p>ListYourShow</p>
+                <p>Corporates</p>
+                <p>Offers</p>
+                <p>Gift Cards</p>
+            </section>
+        </article>
+    </div>
+    <div class="div3">
+        <div class=" img">
+            <button class="libut">< /button>
+            <Button class=" libut libut2 ">></Button>
+        </div>
+        <div>
+            
+        </div>
+
+
+</body>
+
+</html>

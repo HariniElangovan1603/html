@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abstract</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .div1 {
+            background-color: black;
+            display: flex;
+            height: 90px;
+            color: white;
+            justify-content: space-between;
+            padding: 0px 80px;
+            margin-right: 2px;
+
+        }
+
+        .div1 section h1 {
+            margin-right: 10px;
+        }
+
+        .left,
+        .right {
+            display: flex;
+            align-items: center;
+            margin-right: 2px;
+
+        }
+
+        .dot {
+            font-size: 25px;
+            padding: 10px, 20px;
+            margin-left: 10px;
+            border-radius: 7px;
+        }
+
+        .dot1 {
+            background-color: black;
+            border: 1px solid white;
+            color: white;
+            padding: 5px;
+
+        }
+
+        .dot2 {
+            background-color: #4C5FD5;
+            color: white;
+            border: none;
+            padding: 5px;
+
+        }
+
+        .div2 {
+            height: 400px;
+            background-color: #dadbf1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 50px;
+
+        }
+
+        .div2 div h2 {
+            font-size: 80px;
+            margin-bottom: 30px;
+
+        }
+
+        .div2 input {
+            width: 102%;
+            height: 70px;
+            align-items: center;
+            font-size: 20px;
+
+        }
+
+        .pic1 {
+            width: 70%;
+            margin-left: 15%;
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .art {
+            margin-right: 70px;
+            width: 40%;
+        }
+
+        .pic1 h1 {
+            margin-left: 15px;
+            font-size: 24px;
+            font-weight: 30px;
+            padding: 1px;
+
+        }
+
+        .pic1 article h4 {
+            font-size: 22px;
+            margin-left: 15px;
+            font-weight: lighter;
+            padding: 1px;
+        }
+
+        .pic1 article h3 {
+            font-size: 20px;
+            margin-left: 15px;
+            color: #4C5FD5;
+            padding: 1px;
+        }
+
+        .div3 {
+            background-color: black;
+            color: white;
+            padding: 5px;
+            height: 370px;
+            width: 99%;
+
+        }
+
+        .section {
+            display: flex;
+            padding-top: 40px;
+            margin-left: 100px;
+        }
+
+        .div3 section article {
+            margin-right: 100px;
+        }
+
+        .div3 section article h5 {
+            font-size: 22px;
+            font-weight: bolder;
+        }
+
+        .div3 section article h2 {
+            font-size: 17px;
+            font-weight: lighter;
+            padding: 2px;
+        }
+
+        .img {
+            margin-top: 150px;
+        }
+
+        .h2 {
+            font-size: 22px;
+        }
+
+        .pic1 img {
+            width: 10%;
+            height: 50%;
+        }
+         @media (max-width: 768px) {
+            .div1 {
+                flex-direction: column;
+                align-items: center;
+                height: auto;
+                padding: 0 10px;
+            }
+
+            .div1 section {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .pic1 {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .pic1 img,
+            .pic1 article {
+                max-width: 80%;
+            }
+
+            .div2 {
+                padding: 0 10px;
+            }
+
+            .div2 h2 {
+                font-size: 2rem;
+            }
+
+            .div2 input {
+                max-width: 100%;
+                padding: 0 15px;
+            }
+
+            .div3 section {
+                grid-template-rows: auto auto;
+                align-items: center;
+                height: max-content;
+            }
+
+            .div3 section article {
+                max-width: 40%;
+                grid-template-rows: auto auto;
+                align-items: center;
+            }
+
+            .div3 .h2 {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .div1 {
+                padding: 0 5%;
+            }
+
+            .div2 div h2 {
+                font-size :0.1px;
+                text-align: center;
+                
+            }
+
+            .div2 input {
+                font-size: 1rem;
+            }
+
+            .pic1 img  .art{
+                max-width: 90%;
+                font-size: large;
+                margin-left: none;
+            }
+
+            .pic1 article h1 h4 {
+                font-size: 1.5rem;
+            }
+
+            .pic1 article h4 {
+                font-size: 1rem;
+            }
+
+            .div3 .h2 {
+                font-size: 0.9rem;
+                width: fi;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="div1">
+        <section class="left">
+            <img src="c:\Users\ELCOT\Downloads\Abstract.png" alt="img">
+            <h1>Abstract</h1>
+            <h1>|</h1>
+            <h1>Help Center</h1>
+        </section>
+        <section class="right">
+            <input class="dot dot1" type="button" value="Submit a Response">
+            <input class="dot dot2" type="button" value="Sign in">
+        </section>
+    </div>
+    <section class="div2">
+        <div>
+            <h2>How can we help?</h2>
+            <input type="search" placeholder="Search"><br><br>
+        </div>
+    </section>
+    <div>
+        <section class="pic1">
+            <img src="https://help.abstract.com/hc/theming_assets/01HZH4D4GACXWCRKK6JHQ730XD" alt="img">
+            <article class="art">
+                <h1>Using Abstract</h1><br>
+                <h4>Abstract lets you manage,version,<br> and document your designs in one<br> place.</h4><br>
+                <h3>Learn More →</h3><br>
+            </article>
+            <img src="https://help.abstract.com/hc/theming_assets/01HZH4D45NKFCN3388ZCBJB878" alt="img">
+            <article class="art">
+                <h1>Manage your account</h1><br>
+                <h4>Configure your account settings,<br> such as your email, profile details, <br>and password.</h4><br>
+                <h3>Learn More →</h3>
+            </article>
+
+        </section>
+
+    </div>
+    <div>
+        <section class="pic1">
+            <img src="https://help.abstract.com/hc/theming_assets/01HZH4D3M8CRR0C2V5GREVR6HK" alt="img">
+            <article class="art">
+                <h1>Manage organizations, teams,<br> and projects</h1><br>
+                <h4>Use Abstract organizations,<br>teams, and projects to organize<br>your people and your work.</h4>
+                <br>
+                <h3>Learn More →</h3><br>
+            </article>
+            <img src="https://help.abstract.com/hc/theming_assets/01HZH4D38K1S1M9WKWSQZE62YE" alt="img">
+            <article class="art">
+                <h1>Manage billing</h1><br>
+                <h4>Change subscriptions and <br> payment details.<br></h4><br>
+                <h3>Learn More →</h3>
+            </article>
+
+        </section>
+    </div>
+    <div>
+        <section class="pic1">
+            <img src="https://help.abstract.com/hc/theming_assets/01HZH4D3S3QY5190TZE3H8ZSVK" alt="img">
+            <article class="art">
+                <h1>Authenticate to Abstract</h1><br>
+                <h4>Set up and configure SSO, SCIM,<br>and Just-in-Time provisioning.</h4><br>
+                <h3>Learn More →</h3><br>
+            </article>
+            <img src="https://help.abstract.com/hc/theming_assets/01HZH4D3G4S2K93BN3WJPT8600" alt="img">
+            <article class="art">
+                <h1>Abstract support</h1><br>
+                <h4>Get in touch with a human.<br></h4><br>
+                <h3>Learn More →</h3>
+            </article>
+
+        </section>
+    </div>
+    <div class="div3">
+        <section class="section">
+            <article>
+                <h5>Abstract</h5><br>
+                <h2>Start Trial</h2>
+                <h2>Pricing</h2>
+                <h2>Downloads</h2>
+            </article>
+            <article>
+                <h5>Resources</h5><br>
+                <h2>Blog</h2>
+                <h2>Help Center</h2>
+                <h2>Release Notes</h2>
+                <h2>Status</h2>
+            </article>
+            <article>
+                <h5>Community</h5><br>
+                <h2>Twitter</h2>
+                <h2>LinkedIn</h2>
+                <h2>Facebook</h2>
+                <h2>Dribbble</h2>
+                <h2>Podcast</h2>
+            </article>
+            <article>
+                <h5>Company</h5><br>
+                <h2>About Us</h2>
+                <h2>Careers</h2>
+                <h2>Legal</h2><br>
+                <h1>Contact Us</h1>
+                <h2>info@abstract.com</h2>
+
+            </article>
+            <article class="h2">
+                <img class="img" src="c:\Users\ELCOT\Downloads\Abstract.png" alt="img"><br>
+                <h2 class="h2">© Copyright 2025</h2>
+                <h2 class="h2">Abstract Studio Design, Inc.</h2>
+                <h2 class="h2">All rights reserved</h2>
+            </article>
+        </section>
+    </div>
+
+</body>
+
+</html>

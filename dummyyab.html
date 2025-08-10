@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abstract</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* Header section */
+        .div1 {
+            background-color: black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 90px;
+            color: white;
+            padding: 0 5%;
+        }
+
+        .div1 section h1 {
+            margin-right: 10px;
+        }
+
+        .div1 .left,
+        .div1 .right {
+            display: flex;
+            align-items: center;
+        }
+
+        .dot {
+            font-size: 16px;
+            padding: 12px 20px;
+            margin-left: 15px;
+            border-radius: 7px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .dot1 {
+            background-color: black;
+            border: 1px solid white;
+            color: white;
+        }
+
+        .dot2 {
+            background-color: #4C5FD5;
+            color: white;
+            border: none;
+        }
+
+        .dot:hover,
+        .dot:focus {
+            transform: scale(1.05);
+        }
+
+        .dot1:hover {
+            background-color: #333;
+        }
+
+        .dot2:hover {
+            background-color: #3c51b3;
+        }
+
+        /* Hero section */
+        .div2 {
+            height: 400px;
+            background-color: #dadbf1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin-bottom: 50px;
+        }
+
+        .div2 h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .div2 input {
+            width: 100%;
+            max-width: 500px;
+            height: 50px;
+            font-size: 1.25rem;
+            padding: 0 20px;
+            border-radius: 5px;
+        }
+
+        /* Pic1 Section */
+        .pic1 {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 0 5%;
+        }
+
+        .pic1 img {
+            width: 100%;
+            max-width: 45%;  /* Ensures images don’t get too wide */
+            height: 250px;   /* Controls the height of the images */
+            object-fit: cover;  /* Ensures the image covers the container without stretching */
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .pic1 article {
+            max-width: 45%;
+            padding: 10px;
+        }
+
+        .pic1 article h1 {
+            font-size: 1.75rem;
+            margin-bottom: 10px;
+        }
+
+        .pic1 article h4 {
+            font-size: 1.25rem;
+            font-weight: lighter;
+            margin-bottom: 20px;
+        }
+
+        .pic1 article h3 {
+            font-size: 1.2rem;
+            color: #4C5FD5;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        /* Footer Section */
+        .div3 {
+            background-color: black;
+            color: white;
+            padding: 20px;
+        }
+
+        .section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .div3 section article {
+            width: 100%;
+            max-width: 22%;
+            margin-bottom: 20px;
+        }
+
+        .div3 section article h5 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .div3 section article h2 {
+            font-size: 1rem;
+            font-weight: lighter;
+        }
+
+        .div3 .h2 {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-top: 20px;
+        }
+
+        .div3 img {
+            width: 50%;
+            margin: 20px auto;
+        }
+
+        /* Media Queries for Responsiveness */
+        @media (max-width: 800px) {
+            .div1 {
+                flex-direction: column;
+                align-items: center;
+                height: auto;
+                padding: 0 10px;
+            }
+
+            .div1 section {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .pic1 {
+                flex-direction: column;
+                align-items: center;
+                gap: 20px;
+            }
+
+            .pic1 img,
+            .pic1 article {
+                max-width: 80%;
+            }
+
+            .div2 {
+                padding: 0 10px;
+            }
+
+            .div2 h2 {
+                font-size: 2rem;
+            }
+
+            .div2 input {
+                max-width: 100%;
+                padding: 0 15px;
+            }
+
+            .div3 section {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .div3 section article {
+                max-width: 100%;
+            }
+
+            .div3 .h2 {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .div1 {
+                padding: 0 5%;
+            }
+
+            .div2 h2 {
+                font-size: 1.8rem;
+            }
+
+            .div2 input {
+                font-size: 1rem;
+            }
+
+            .pic1 img {
+                max-width: 90%;
+            }
+
+            .pic1 article h1 {
+                font-size: 1.5rem;
+            }
+
+            .pic1 article h4 {
+                font-size: 1rem;
+            }
+
+            .div3 .h2 {
+                font-size: 0.9rem;
+            }
+
+            .dot {
+                font-size: 18px;
+                padding: 14px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="div1">
+        <section class="left">
+            <img src="https://via.placeholder.com/150" alt="Abstract logo">
+            <h1>Abstract</h1>
+            <h1>|</h1>
+            <h1>Help Center</h1>
+        </section>
+        <section class="right">
+            <input class="dot dot1" type="button" value="Submit a Response">
+            <input class="dot dot2" type="button" value="Sign in">
+        </section>
+    </div>
+    <section class="div2">
+        <div>
+            <h2>How can we help?</h2>
+            <input type="search" placeholder="Search">
+        </div>

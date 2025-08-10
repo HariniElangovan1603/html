@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        
+            
+
+        }
+
+        .div1 {
+            background-color: #1a2456;
+            color: #d1aea4;
+            height: 60px;
+            width: 90%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 55px;
+            position: fixed;
+            border-radius: 5px;
+            margin: 15px;
+
+
+
+
+
+        }
+
+        .space {
+            margin-right: 10px;
+        }
+
+        .left {
+            display: flex;
+            align-items: center;
+
+        }
+
+        .right {
+            display: flex;
+            align-items: center;
+            gap: 27px;
+        }
+
+        .img-main {
+            background-image: url("https://monogramcc.com/static/9a0b554db1990565457610c5f83b3ad7/91943/shop_cta_xl_896f6b8270.webp");
+            background-size: cover;
+            height: 600px;
+            color: #dab3a8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+
+
+
+        }
+
+        .main {
+            font-size: 50px;
+            font-weight: bolder;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+        }
+
+        .context {
+            width: 500px;
+            height: 200px;
+        }
+
+        .small {
+            font-size: 21px;
+            font-weight: lighter;
+            padding-top: 12px;
+        }
+
+        .div2 {
+            background-color: rgb(235, 233, 233);
+            color: #1a2456;
+            display: grid;
+            grid-template-columns: auto auto;
+            height: 150vh;
+            padding-top: 50px;
+            gap: 50px;
+            justify-content: center;
+
+
+
+        }
+
+        .pic1 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Everyday-Bundle-Mocks-final_1366x911_crop_center.jpg.webp?v=1660013247");
+            width: 600px;
+            height: 400px;
+            background-size: cover;
+            justify-content: end;
+            display: flex;
+
+
+        }
+        .pic1:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Everyday-Bundle-Mocks-horizontal_1366x911_crop_center.jpg.webp?v=1668446709");
+            width: 600px;
+            height: 400px;
+            background-size: cover;
+            justify-content: end;
+            display: flex;
+        }
+
+        .pic2 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_TravelerClosedBracket1_Monogram_May20204517_d3899632-1a43-425f-a16a-1d5b968810c7_1366x911_crop_center.jpg.webp?v=1623682377");
+            width: 600px;
+            height: 400px;
+            background-size: cover;
+            justify-content: end;
+            display: flex;
+
+        }
+        .pic2:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_TravelerBracket1_Monogram_May2020_4561_30a35bd4-01b4-44db-894a-e06162d8ab77_1366x911_crop_center.jpg.webp?v=1668433146");
+            width: 600px;
+            height: 400px;
+            background-size: cover;
+            justify-content: end;
+            display: flex;
+
+        }
+
+        .pic3 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_StudioClosedBracket1_Monogram_May20204507_548446cb-17c9-4fc2-8b12-ae1b1a308a7e_1366x911_crop_center.jpg.webp?v=1623269261");
+            width: 600px;
+            height: 400px;
+            background-size: cover;
+            justify-content: end;
+            display: flex;
+
+        }
+        .pic3:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_StudioBracket1_Monogram_May2020_4558_53685b21-b09f-45b0-85a2-180d6acfafac_1366x911_crop_center.jpg.webp?v=1668433210");
+            width: 600px;
+            height: 400px;
+            background-size: cover;
+            justify-content: end;
+            display: flex;
+
+        }
+        
+
+
+        .pic4 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_MasterClosedBracket1_Monogram_May20204494_1366x911_crop_center.jpg.webp?v=1623682600");
+            width: 600px;
+            height: 400px;
+            background-size: cover;
+            justify-content: end;
+            display: flex;
+
+        }
+
+        .pic4:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_MasterBracket1_Monogram_May2020_4555_1366x911_crop_center.jpg.webp?v=1668433240https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_MasterBracket1_Monogram_May2020_4555_1366x911_crop_center.jpg.webp?v=1668433240 ");
+            width: 600px;
+            height: 400px;
+            background-size: cover;
+            justify-content: end;
+            display: flex;
+
+        }
+
+
+
+        .button {
+            background-color: #ff8b68;
+            color: black;
+            padding: 7px;
+            font-weight: 700;
+            width: 110px;
+            height: 5vh;
+            border: none;
+            justify-content: flex-end;
+
+
+
+
+        }
+
+        .right1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 3px;
+        }
+
+        .left1 {
+            font-weight: bolder;
+            font-size: 20px;
+            padding: 2px;
+
+        }
+
+        .h6 {
+            font-size: 14px;
+            font-weight: lighter;
+            padding-top: 7px;
+
+        }
+
+        .h5 {
+            font-size: 14px;
+            color: rgb(68, 68, 71);
+            font-weight: lighter;
+
+        }
+
+
+        .div3 {
+            display: grid;
+            width: 100%;
+            grid-template-columns: auto;
+            background-color: rgb(235, 233, 233);
+            justify-content: center;
+            align-items: center;
+            color: #1a2456;
+            padding-bottom: 40px;
+
+
+
+        }
+
+        .common {
+
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboard_Multipad-v2_1366x925_crop_center.png.webp?v=1711651403");
+            width: 1245px;
+            height: 630px;
+            background-size: 100% 100%;
+            padding-top: 22px;
+            justify-content: end;
+            display: flex;
+        }
+         .common:hover {
+
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboard_2_878639a5-2865-4c4f-a21e-498f3a3db3b8_1366x768_crop_center.jpg.webp?v=1712087494https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboard_2_878639a5-2865-4c4f-a21e-498f3a3db3b8_1366x768_crop_center.jpg.webp?v=1712087494");
+            width: 1245px;
+            height: 630px;
+            background-size: 100% 100%;
+            margin-top: 21px;
+            justify-content: end;
+            display: flex;
+        }
+
+
+        .main-content {
+            background-image: url("https://monogramcc.com/static/fb6b98aa90bbce383e12a09c50936e96/9ee2a/shop-banner-module.webp");
+            height: 500px;
+            padding: 40px;
+            background-size: 100% 100%;
+            background-color: #f0efed;
+            color: #1a2456;
+
+        }
+
+        .main-content .type {
+            margin-top: 57px;
+            font-size: 35px;
+            text-align: center;
+        }
+
+        .kutty {
+            margin-top: 20px;
+            font-size: 24px;
+            text-align: center;
+            font-weight: lighter;
+        }
+
+        .div4 {
+            background-color: #f0efed;
+            color: #1a2456;
+            display: grid;
+            grid-template-columns: auto auto auto;
+            justify-content: center;
+            align-items: center;
+            height: 2200px;
+            gap: 50px;
+
+        }
+
+        .all {
+            justify-content: end;
+            margin-top: 20px;
+            margin-right: end;
+        }
+
+        .left2 {
+            width: 100px;
+        }
+
+        .left3 {
+            width: 200px;
+
+        }
+
+        .left4 {
+            width: 250px;
+        }
+
+        .photo1 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboardv2_1366x1363_crop_center.png.webp?v=1711651435 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+
+        }
+        .photo1:hover{
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/files/preview_images/d1564dbc344144d594c1e602d3ab46d7.thumbnail.0000000000_1366x768_crop_center.jpg.webp?v=1712243546");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+
+        }
+
+
+        .photo2 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/files/MonogramMultipad_1366x993_crop_center.png.webp?v=1711648070 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+
+        }
+
+        .photo2:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/files/Monogram_Keyboard_3_45ca86e3-ee84-48a0-b55d-c991d2e57e3c_1366x768_crop_center.jpg.webp?v=1712087520 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+
+        }
+
+        .photo3 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_CoreBracket1_Monogram_May20204545_ccb8b10a-0772-448b-9857-a14fa83bd5b7_1366x911_crop_center.jpg.webp?v=15936516405 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+            margin-top: 15px;
+
+        }
+        .photo3:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_CoreBracket1_Monogram_May2020_4578_6683fd8e-be63-45bb-9fbd-dd82a4838db8_1366x911_crop_center.jpg.webp?v=1593651640 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+            margin-top: 15px;
+            
+            
+
+        }
+       
+       
+
+        .photo4 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_SliderHeroBracket1_Monogram_May20204536_8b0e1987-0315-491e-9951-a9404031b55a_1366x911_crop_center.jpg.webp?v=1593651879 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+        .photo4:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_SliderBracket1_Monogram_May2020_4565_f941e8d9-d194-47ee-a54a-79132f105e34_1366x911_crop_center.jpg.webp?v=1593651879 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+
+        .photo5 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_OrbiterBracket1_Monogram_May20204542_50105ec2-8b68-4ed5-ac4e-ac261c36459c_1366x911_crop_center.jpg.webp?v=1593651849 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+        .photo5:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_OrbiterHero_Monogram_May2020_4568_3d64e8b3-71ce-441a-9fcd-2b054c423310_1366x911_crop_center.jpg.webp?v=1593651849 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+
+        .photo6 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_KeysBracket1_Monogram_May20204548_c26eef0c-c95c-40e6-8fd3-abe1f59abfcd_1366x911_crop_center.jpg.webp?v=1593651769 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+        .photo6:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_KeysBracket1_Monogram_May2020_4571_43b65ca9-4fde-4f55-9f0e-32374554ce76_1366x911_crop_center.jpg.webp?v=1593651769 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+
+        .photo7 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Packaging_DialHeroBracket1_Monogram_May20204539_375e79fb-32f0-447b-b606-3dd0ac8318f6_1366x911_crop_center.jpg.webp?v=1593651701 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+        .photo7:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Consoles_DialBracket1_Monogram_May2020_4575_981a6401-f834-4094-9a6e-6cd7d0b374ca_1366x911_crop_center.jpg.webp?v=1593651701 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+
+        .photo8 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/20221018_MonogramCC_Case_06_1366x911_crop_center.jpg.webp?v=1666726898 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+            margin-top: 50px;
+        }
+        .photo8:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/20221018_MonogramCC_Case_02_1366x911_crop_center.jpg.webp?v=1666799808 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+            margin-top: 50px;
+        }
+
+        .photo9 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-video-final-august_1366x984_crop_center.jpg.webp?v=1661441054 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+        .photo9:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-video-final-august_1366x984_crop_center.jpg.webp?v=1661441054 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+
+        .photo10 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-photo-final-august_1366x984_crop_center.jpg.webp?v=1661440997 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+
+        .photo11 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/SW-box-render-mini-midi-final-august_1366x984_crop_center.jpg.webp?v=1661440892 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+
+        .photo12 {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/Care-updated-traveler_1366x904_crop_center.jpg.webp?v=1633483052 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+        
+        .photo12:hover {
+            background-image: url("https://cdn.shopify.com/s/files/1/0974/7950/products/MONO_CONSOLE_CARE_STU_453eaa1a-02d9-4ba7-9d9a-8d05e2915f8f_1366x904_crop_center.jpg.webp?v=1633485492 ");
+            background-size: 100% 100%;
+            width: 380px;
+            height: 400px;
+            justify-content: end;
+            display: flex;
+        }
+        
+        .div5 {
+            background-color: #1a2456;
+            color:#cc9a9a;
+            padding:6px;
+            height: 250px;
+            letter-spacing: 1px;
+            width: 99%;
+            
+           
+           
+        }
+
+        .section {
+            display: flex;
+            padding-top: 40px;
+            margin-left: 101px;
+        }
+
+        .div5 section article {
+            margin-right: 50px;
+        }
+
+        .div5 section article h5 {
+            font-size: 12px;
+            font-weight: bolder;
+        }
+
+         
+        .show {
+            font-size: 12px;
+            background-color: #1a2456;
+            color:white;
+            border:none;
+            border-radius: 20px;
+            padding: 7px;
+            height: 28px;
+            width: 25%;
+            font-weight: 400px;
+        }
+        .photo3:hover .show{
+            font-size: 12px;
+            font-weight: 400    ;
+            background-color: #1a2456;
+            color: white;
+            border:none;
+            border-radius: 20px;
+            padding: 7px;
+            height: 28px;
+            width: 25%;
+        }
+
+        .photo3:hover h5{
+            display: none;
+            justify-content: end;
+        }
+
+        
+       
+        
+
+        .div5 section article h2 {
+            font-size: 12px;
+            font-weight: 200px;
+            padding:5px;
+        }
+
+        .img {
+            margin-top: 150px;
+        }
+
+        .h2 {
+            font-size: 22px;
+        }
+
+        .pic1 img {
+            width: 10%;
+            height: 50%;
+        }
+        .gap{
+            row-gap: 2px;
+            gap: 2px;
+        }
+        .last-bx1{
+            background-color: #1a2456;
+            border: 1px solid #cc9a9a;
+            padding: 5px;
+            margin-right: 5px;
+        }
+        .last-bx2{
+           
+            background-color: #cc9a9a;
+            padding: 5px;
+            border: none;
+            border-radius: 20px;
+            color: #1a2456;
+            width: 30%;
+            font-size: 11px;
+            font-weight: 600;
+            height: 32px;
+            
+        }
+        
+    </style>
+    <title>Monogram.</title>
+</head>
+
+<body>
+    <div class="div1">
+        <section class="left">
+            <img class="space"
+                src="C:\Users\ELCOT\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Screenshot 2025-03-07 134701.png">
+            <h4>MONOGRAM</h4>
+        </section>
+        <section class="right">
+            <h5>HOW IT WORKS</h5>
+            <h5>WORKFLOWS</h5>
+            <h5>DOWNLOAD</h5>
+            <h5>BLOG</h5>
+            <h5>SUPPORT</h5>
+            <h5>SHOP</h5>
+            <img src="C:\Users\ELCOT\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Screenshot 2025-03-07 141122.png"
+                alt="img">
+            <h5>USD </h5>
+        </section>
+    </div>
+    <div class="img-main ">
+        <section class="main">
+            <div class="context">
+                <p>A Console for </p>
+                <p>Every Workflow</p>
+                <h4 class="small">Discover the perfect console for yours.</h4>
+            </div>
+    </div>
+    <div class="div2">
+        <div>
+            <div class="pic1 ">
+                <button class="button all ">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left1">MINI CONSOLE</p>
+                <h5 class="h5">Sold Out</h5>
+            </div>
+            <div>
+                <h6 class="h6">Ideal for everyday shortcuts. Adaptable to any workflow.</h6>
+            </div>
+        </div>
+        <div>
+            <div class="pic2 ">
+                <button class="button all">PRE-ORDER</button>
+            </div>
+            <div class="right1">
+                <p class="left1">AUDIO CONSOLE</p>
+                <h5 class="h5">Sold Out</h5>
+            </div>
+            <div>
+                <h6 class="h6">Ideal for music & audio. Adaptable to any workflow.</h6>
+            </div>
+        </div>
+        <div>
+            <div class="pic3 ">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left1">PHOTO CONSOLE</p>
+                <h5 class="h5">Sold Out</h5>
+            </div>
+            <div>
+                <h6 class="h6">Ideal for photo & video. Adaptable to any workflow.</h6>
+            </div>
+        </div>
+        <div>
+            <div class="pic4 ">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left1">VIDEO CONSOLE</p>
+                <h5 class="h5">Sold Out</h5>
+            </div>
+            <div>
+                <h6 class="h6">Ideal for Video & Film. Adaptable to any workflow.</h6>
+            </div>
+        </div>
+
+    </div>
+    <div class="div3">
+        <div class="common ">
+            <button class="button">PRE-ORDER</button><br>
+        </div>
+        <div class="right1">
+            <p class="left1">MONOGRAM KEYBOARD + MULTIPAD</p>
+            <h5 class="h5">Sold Out</h5>
+        </div>
+        <div>
+            <h6 class="h6">Adaptable to any workflow.</h6>
+        </div>
+
+    </div>
+    <div class="main-content">
+
+        <div>
+            <h1 class="type">CREATE YOUR OWN CONSOLE</h1>
+            <h5 class="kutty"> Add-on to make it perfect.</h5>
+        </div>
+
+
+    </div>
+    <div class="div4">
+        <div>
+            <div class="photo1">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left1">MONOGRAM KEYBOARD </p>
+                <h5 class="h5">Sold Out</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo2">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left1">MONOGRAM MULTIPAD</p>
+                <h5 class="h5">Sold Out</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo3">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left2 left1">MONOGRAM CORE</p><br>
+
+                <h5 class="h5 ">$159</h5>
+                <button class="show" >SHOP NOW</button>
+               
+            </div>
+        </div>
+
+        <div>
+            <div class="photo4">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left1">SLIDER MODULE</p><br>
+
+                <h5 class="h5">Sold Out</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo5">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class=" left1">ORBITER MODULE</p><br>
+
+                <h5 class="h5">Sold Out</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo6">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class=" left1">ESSENTIAL KEYS MODULE</p><br>
+
+                <h5 class="h5">Sold Out</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo7">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class=" left1">DIAL MODULE</p><br>
+
+                <h5 class="h5">Sold Out</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo8">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right8">
+                <p class="left4 left1">MONOGRAM CARRYING CASE</p><br>
+                <h5 class="h5">Sold Out</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo9">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left3 left1">CONSOLE PACK: VIDEO</p><br>
+
+                <h5 class="h5">$69</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo10">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left3 left1">CONSOLE PACK: PHOTO</p><br>
+
+                <h5 class="h5">$39</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo11">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left3 left1">CONSOLE PACK: AUDIO</p><br>
+
+                <h5 class="h5">$29</h5>
+            </div>
+        </div>
+
+        <div>
+            <div class="photo12">
+                <button class="button all">PRE-ORDER</button><br>
+            </div>
+            <div class="right1">
+                <p class="left2 left1">MONOGRAM CARE</p><br>
+
+                <h5 class="h5">$19- $129</h5>
+            </div>
+        </div>
+
+
+
+    </div>
+    <div class="div5">
+        <section class="section">
+            <article>
+                <h5>MONOGRAM</h5><br>
+                <h2>305 King St. W.</h2>
+                <h2>Suite 502</h2>
+                <h2>Kitchener, ON</h2>
+                <h2>Canada</h2>
+            </article>
+            <article>
+                <h5>QUICK LINKS</h5><br>
+                <h2>Home</h2>
+                <h2>How it Works</h2>
+                <h2>Shop</h2>
+                <h2>Download</h2>
+            </article>
+            <article>
+                <h5>HELP</h5><br>
+                <h2>FAQs</h2>
+                <h2>Support Center</h2>
+                <h2>Shipping and Sales</h2>
+            </article>
+            <article>
+                <h5>INFORMATION</h5><br>
+                <h2>About Us</h2>
+                <h2>Work with us</h2>
+                <h2>Privacy Policy</h2>
+                <h2>Terms of Use</h2>
+                <h2>Terms of Sale</h2>
+                <h2> Press Kit</h2>
+
+            </article>
+            <article class="gap">
+                <h5>SUBSCRIBE TO MONOGRAM</h5><br>
+                <h2>Master productivity with Creative Console and get all </h2> 
+                <h2>the latest Monogram news.</h2><br>
+                <label for="email"></label>
+                <input class="last-bx1" type="email" id="email" name="email" placeholder="Email Address">
+                <input class="last-bx2" type="submit" value="SUBMIT"><br><br>
+                <img src="C:\Users\ELCOT\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Screenshot 2025-03-14 161742.png" alt="img"><br>
+                <h2>© Monogram 2025</h2>
+
+            </article>
+          
+        </section>
+    </div>
+
+</body>
+
+
+
+
+</html>

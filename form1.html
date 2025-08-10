@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+
+<body>
+    <form action="">
+        <label for="fname">Firstname</label>
+        <input type="text" id="fname" name="Firstname" pattern="[A-Za-z]{4,}">
+        <label for="lname">Lastname</label>
+        <input type="text" id="lname" name="lastname" minlength="8"><br><br>  
+        <label for="age">Age</label><br>
+        <input type="number" id="age" name="age" placeholder=" eg.0-120" min="0" max="120"><br><br>
+        <label for="Phone">PhoneNo</label>
+        <input type="tel" id="phone" name="phone" pattern="[6-9]{1}[0-9]{9}" required><br><br>
+        <label for="pwd">Password</label>
+        <input type="password" id="pwd" name="password" required><br><br>
+        <input type="submit" value="submit">                                
+    </form>
+
+</body>
+
+</html>
